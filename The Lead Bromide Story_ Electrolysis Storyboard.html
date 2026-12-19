@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Lead Bromide Story: Electrolysis Storyboard</title>
+<meta name="claude:search" content="Animated storyboard for IGCSE chemistry students on electrolysis of molten lead(II) bromide. Step-by-step scenes show why substances conduct, ions freeing on melting, lead forming at the cathode, bromine at the anode and the complete circuit. Colourful, illustrated, designed by Aasia Khawar.">
+<style>
+:root{--bg:#fff7ed;--card:#fff;--ink:#1e293b;--mut:#475569;--hd:#1e3a8a;--or:#f97316;--tl:#0d9488;--kp:#fef3c7;--kpb:#f59e0b;--line:#e2e8f0}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0f172a;--card:#1e293b;--ink:#f1f5f9;--mut:#cbd5e1;--hd:#1e40af;--kp:#422006;--line:#334155}}
+*{box-sizing:border-box}
+html{height:100%;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;font-family:"Segoe UI",system-ui,Arial,sans-serif;background:var(--bg);color:var(--ink);padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+header{background:linear-gradient(120deg,var(--hd),#7c3aed 60%,var(--or));color:#fff;text-align:center;padding:14px 12px}
+header h1{margin:0;font-size:1.25rem}header .by{font-size:1rem;font-weight:700;letter-spacing:.5px}
+header .q{font-style:italic;font-size:.9rem;margin-top:4px;opacity:.95}
+main{max-width:860px;margin:0 auto;padding:12px}
+.sc{display:none}.sc.on{display:block;animation:fi .5s}
+@keyframes fi{from{opacity:0;transform:translateY(8px)}}
+.tag{display:inline-block;background:var(--or);color:#fff;border-radius:20px;padding:2px 12px;font-size:.8rem;font-weight:700}
+h2{margin:6px 0 8px;color:var(--hd)}@media(prefers-color-scheme:dark){h2{color:#93c5fd}}
+.card{background:var(--card);border:2px solid var(--line);border-radius:16px;padding:8px;margin-bottom:10px}
+svg{width:100%;height:auto;display:block}
+ol.st{list-style:none;padding:0;margin:0}
+ol.st li{background:var(--card);border-left:6px solid var(--tl);border-radius:10px;padding:8px 10px;margin:6px 0;opacity:0;animation:fi .6s forwards;font-size:.98rem;line-height:1.45}
+ol.st li:nth-child(1){animation-delay:.4s}ol.st li:nth-child(2){animation-delay:1.6s}ol.st li:nth-child(3){animation-delay:2.8s}ol.st li:nth-child(4){animation-delay:4s}ol.st li:nth-child(5){animation-delay:5.2s}
+.kp{background:var(--kp);border:2px dashed var(--kpb);border-radius:12px;padding:8px 10px;margin:8px 0;font-size:.95rem}
+.kp b:first-child{color:#b45309}
+.eq{font-size:1.15rem;font-weight:700;text-align:center;background:#ede9fe;color:#4c1d95;border-radius:10px;padding:8px;margin:8px 0}
+.g4{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.g4 div{background:var(--card);border:2px solid var(--line);border-radius:12px;padding:4px;text-align:center;font-size:.85rem}
+.yes{color:#15803d;font-weight:700}.no{color:#b91c1c;font-weight:700}
+nav{position:sticky;bottom:0;background:var(--card);border-top:2px solid var(--line);display:flex;justify-content:center;align-items:center;gap:10px;padding:8px;padding-bottom:calc(8px + env(safe-area-inset-bottom,0px))}
+button{background:var(--hd);color:#fff;border:0;border-radius:24px;padding:10px 22px;font-size:1rem;font-weight:700;cursor:pointer}
+button:disabled{opacity:.35}
+#dots{display:flex;gap:6px}#dots i{width:10px;height:10px;border-radius:50%;background:var(--line)}#dots i.on{background:var(--or)}
+footer{text-align:center;font-size:.8rem;color:var(--mut);padding:6px 0 14px}
+.p{animation:dr 3s ease-in-out infinite alternate}
+@keyframes dr{to{transform:translate(var(--dx),var(--dy))}}
+.v{animation:vb .4s linear infinite alternate}@keyframes vb{to{transform:translate(1.5px,1.5px)}}
+.el{animation:ef 1.4s linear infinite}@keyframes ef{from{transform:translateX(-14px)}to{transform:translateX(14px)}}
+.melt{animation:ml 7s ease-in-out infinite}@keyframes ml{0%,25%{transform:none}50%,85%{transform:translate(var(--dx),var(--dy))}100%{transform:none}}
+.glow{animation:gl 1s ease-in-out infinite alternate}@keyframes gl{from{opacity:.25}to{opacity:1}}
+.fl{animation:fk .35s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:50% 100%}@keyframes fk{to{transform:scaleY(1.3)}}
+.bb{animation:bu 2.4s linear infinite}@keyframes bu{from{transform:translateY(0);opacity:1}to{transform:translateY(-110px);opacity:0}}
+.pbm{animation:pm 3s linear infinite}@keyframes pm{0%{transform:translate(0,0);opacity:0}30%{opacity:1}100%{transform:translate(0,70px);opacity:1}}
+/* cathode */
+.ci{animation:ci 6s linear infinite}
+@keyframes ci{0%{transform:translate(0,0);opacity:0}8%{opacity:1}48%,62%{transform:translate(var(--tx),0)}100%{transform:translate(var(--tx),95px)}}
+.fo{animation:fo 6s linear infinite}@keyframes fo{0%,52%{opacity:1}58%,100%{opacity:0}}
+.fn{animation:fn 6s linear infinite}@keyframes fn{0%,52%{opacity:0}58%,100%{opacity:1}}
+.ce{animation:ce 6s linear infinite}@keyframes ce{0%{transform:translate(0,0);opacity:1}46%{transform:translate(0,115px);opacity:1}48%,100%{transform:translate(0,115px);opacity:0}}
+/* anode */
+.ba{animation:ba 6s linear infinite}
+@keyframes ba{0%{transform:translate(0,0);opacity:0}8%{opacity:1}45%{transform:translate(68px,0)}58%{transform:translate(68px,var(--m))}100%{transform:translate(68px,calc(var(--m) - 120px));opacity:0}}
+.ae{animation:ae 6s linear infinite}@keyframes ae{0%,44%{opacity:0;transform:translate(0,0)}46%{opacity:1}90%{transform:translate(0,-125px);opacity:1}100%{transform:translate(0,-125px);opacity:0}}
+.mi{animation:mi 3.5s linear infinite}@keyframes mi{from{transform:translateX(var(--a))}to{transform:translateX(var(--b))}}
+
+.nar{background:var(--card);border:2px solid var(--tl);border-radius:14px;padding:8px 10px;margin-bottom:10px}
+.nar label{font-size:.85rem;margin-left:8px}.lb{background:var(--tl);padding:8px 16px;font-size:.95rem}
+.tr{font-size:.92rem;line-height:1.7;color:var(--mut);margin:6px 0 0}.tr span.hl{background:#fde68a;color:#1e293b;border-radius:4px}
+.zi{animation:zi 6s linear infinite}@keyframes zi{0%{transform:translate(0,0);opacity:0}8%{opacity:1}45%,70%{transform:translate(-285px,0)}100%{transform:translate(-285px,80px);opacity:0}}
+.zb{animation:zb 6s linear infinite}@keyframes zb{0%{transform:translate(0,0);opacity:0}8%{opacity:1}44%{transform:translate(328px,0)}58%{transform:translate(328px,var(--m))}100%{transform:translate(328px,calc(var(--m) - 140px));opacity:0}}
+.k1{animation:k1 6s linear infinite}@keyframes k1{0%,51%{opacity:1}52%,100%{opacity:0}}
+.k2{animation:k2 6s linear infinite}@keyframes k2{0%,51%{opacity:0}52%,59%{opacity:1}60%,100%{opacity:0}}
+.k3{animation:k3 6s linear infinite}@keyframes k3{0%,59%{opacity:0}60%,100%{opacity:1}}
+.kc{animation:kc 6s linear infinite}@keyframes kc{0%,59%{fill:#64748b}60%,100%{fill:#cbd5e1}}
+.a1{animation:a1 6s linear infinite}@keyframes a1{0%,45%{opacity:1}46%,100%{opacity:0}}
+.a2{animation:a2 6s linear infinite}@keyframes a2{0%,45%{opacity:0}46%,100%{opacity:1}}
+.ac{animation:ac 6s linear infinite}@keyframes ac{0%,45%{fill:#f97316}46%,100%{fill:#92400e}}
+.j1{animation:j1 6s linear infinite}@keyframes j1{0%,45%{opacity:0;transform:none}46%{opacity:1}52%{opacity:1;transform:translate(26px,8px)}53%,100%{opacity:0;transform:translate(26px,8px)}}
+.j2{animation:j2 6s linear infinite}@keyframes j2{0%,53%{opacity:0;transform:none}54%{opacity:1}60%{opacity:1;transform:translate(26px,-12px)}61%,100%{opacity:0;transform:translate(26px,-12px)}}
+.c1{animation:c1 6s linear infinite}@keyframes c1{0%,44%{opacity:1}45%,100%{opacity:0}}
+.c2{animation:c2 6s linear infinite}@keyframes c2{0%,44%{opacity:0}45%,60%{opacity:1}61%,100%{opacity:0}}
+.c3{animation:c3 6s linear infinite}@keyframes c3{0%,60%{opacity:0}61%,100%{opacity:1}}
+.ev1{animation:e1 6s linear infinite}@keyframes e1{0%,45%{opacity:0}46%,91%{opacity:1}93%,100%{opacity:0}}
+.ev2{animation:e2 6s linear infinite}@keyframes e2{0%,51%{opacity:0}52%,96%{opacity:1}98%,100%{opacity:0}}
+</style></head><body>
+<header><div class="by">✨ Designed by Aasia Khawar ✨</div><h1>⚡ Electrolysis: The Lead Bromide Story</h1><div class="q">“To do your best and not to compete with others.”</div></header>
+<main id="m"></main>
+<nav><button id="pv">◀ Back</button><div id="dots"></div><button id="nx">Next ▶</button></nav>
+<footer>Based on Principles of Chemistry, Chapter 10 Electrolysis (pp. 102–104) · © Aasia Khawar</footer>
+<script>
+const R=(a,b)=>a+Math.random()*(b-a);
+const io=(x,y,t,c='p')=>{const p=t=='p';return `<g class="${c}" style="--dx:${R(-40,40)}px;--dy:${R(-28,28)}px;animation-delay:-${R(0,3).toFixed(1)}s"><circle cx="${x}" cy="${y}" r="${p?15:11}" fill="${p?'#64748b':'#f97316'}"/><text x="${x}" y="${y+4}" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">${p?'2+':'−'}</text></g>`};
+const em=(x,y,c='')=>`<g class="${c}"><circle cx="${x}" cy="${y}" r="6" fill="#2563eb"/><text x="${x}" y="${y+3}" text-anchor="middle" font-size="8" fill="#fff" font-weight="700">e⁻</text></g>`;
+const T=(x,y,s,c='#1e293b',z=13,a='middle')=>`<text x="${x}" y="${y}" text-anchor="${a}" font-size="${z}" font-weight="700" fill="${c}">${s}</text>`;
+// shared cell: crucible, melt, electrodes, circuit on top
+const cell=(inner,bulb=1)=>`<svg viewBox="0 0 600 330"><defs><linearGradient id="lq" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fcd34d"/><stop offset="1" stop-color="#f59e0b"/></linearGradient></defs>
+<path d="M110 120V250Q110 275 135 275H465Q490 275 490 250V120" fill="none" stroke="#475569" stroke-width="6"/>
+<rect x="113" y="170" width="374" height="102" fill="url(#lq)" opacity=".75"/>
+<rect x="160" y="55" width="20" height="175" rx="4" fill="#334155"/><rect x="420" y="55" width="20" height="175" rx="4" fill="#334155"/>
+<path d="M170 55V30H270M330 30H365M395 30H430V55" fill="none" stroke="#b45309" stroke-width="4"/>
+<rect x="270" y="14" width="60" height="32" rx="5" fill="#16a34a"/>${T(300,34,'6 V',"#fff",14)}${T(280,10,'−','#dc2626',16)}${T(320,10,'+','#16a34a',16)}
+<circle cx="380" cy="30" r="15" fill="#fde047" stroke="#b45309" stroke-width="3" class="${bulb?'glow':''}"/>
+${T(170,48,'Cathode','#1d4ed8',11)}${T(430,48,'Anode','#c2410c',11)}${T(300,300,'molten lead(II) bromide','#92400e',12)}
+${[0,1,2].map(i=>`<path class="fl" d="M${250+i*50} 305q-10-14 0-28q10 14 0 28" fill="#ef4444" style="animation-delay:-${i*.12}s"/>`).join('')}${T(300,326,'🔥 heat keeps it melted','#b91c1c',11)}
+<g fill="#2563eb"><polygon points="190,30 202,24 202,36"/><polygon points="170,112 164,100 176,100"/><polygon points="430,96 424,108 436,108"/><polygon points="346,30 358,24 358,36"/></g>${T(222,22,'e⁻ flow','#2563eb',10)}${T(128,112,'e⁻ flow ↓','#2563eb',10)}${T(472,100,'e⁻ ↑','#2563eb',10)}${inner}</svg>`;
+const li=a=>`<ol class="st">${a.map(x=>`<li>${x}</li>`).join('')}</ol>`;
+const kp=t=>`<div class="kp"><b>🔑 Key point: </b>${t}</div>`;
+// scene 2 mini boxes
+const box=(t,ok,inner)=>`<div><svg viewBox="0 0 200 130"><rect x="4" y="4" width="192" height="122" rx="10" fill="#f8fafc" stroke="#94a3b8"/>${inner}</svg><b>${t}</b><br><span class="${ok?'yes':'no'}">${ok?'✔ conducts':'✘ does not conduct'}</span></div>`;
+let g1='',g2='',g3='';
+for(let r=0;r<3;r++)for(let c=0;c<5;c++){g1+=`<circle cx="${30+c*35}" cy="${28+r*35}" r="10" fill="#f59e0b"/><text x="${30+c*35}" y="${32+r*35}" font-size="11" text-anchor="middle" fill="#fff" font-weight="700">+</text>`;g2+=io(30+c*35,28+r*35,(r+c)%2?'n':'p','v');}
+for(let i=0;i<3;i++)g1+=`<g class="el" style="animation-delay:-${i*.4}s">${em(40+i*45,46)}${em(60+i*45,84)}</g>`;
+for(let i=0;i<7;i++)g3+=io(R(25,175),R(25,105),i%2?'n':'p');
+const mol=[[45,40],[130,40],[45,95],[130,95]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="11" fill="#38bdf8"/><circle cx="${x+18}" cy="${y}" r="11" fill="#38bdf8" opacity=".8"/>`).join('');
+// melting grid
+let mg='';for(let r=0;r<3;r++)for(let c=0;c<6;c++){const p=(r+c)%2==0;mg+=io(150+c*60,120+r*45,p?'p':'n','melt').replace('class="melt"','class="melt"');}
+const S=[
+`<span class="tag">Scene 1</span><h2>Meet the heroes of our story</h2><div class="card"><svg viewBox="0 0 600 250"><rect width="600" height="250" rx="14" fill="#ecfeff"/>${T(300,40,'We are going to watch electricity break a compound apart!','#0f766e',18)}
+${io(120,130,'p','p')}${T(120,175,'Pb²⁺ lead ion','#475569')}${io(300,130,'n','p')}${io(345,150,'n','p')}${T(322,195,'Br⁻ bromide ions','#c2410c')}${em(500,130,'el')}${T(500,175,'electrons','#1d4ed8')}${T(300,230,'Electrolysis = splitting a compound using electricity ⚡','#7c3aed',15)}</svg></div>
+${li(['<b>Goal today:</b> understand what happens to lead(II) bromide, <b>PbBr₂</b>, when we pass electricity through it.','Press <b>Next ▶</b> to go scene by scene. Watch the animation first, then read the steps.','<b>Chemistry only</b> topic: you will explain why things conduct and write <b>half-equations</b>.'])}`,
+
+`<span class="tag">Scene 2</span><h2>Why do things conduct electricity?</h2><div class="g4">${box('Metal',1,g1+T(100,122,'electrons are free to move','#1d4ed8',10))}${box('Solid ionic (PbBr₂)',0,g2+T(100,122,'ions locked in place','#475569',10))}${box('Molten / dissolved ionic',1,g3)}${box('Covalent compound',0,mol+T(100,122,'no charged particles','#475569',10))}</div>
+${li(['To conduct, a substance needs <b>charged particles</b> that are <b>free to move</b>.','<b>Metals:</b> a lattice of positive ions in a sea of delocalised electrons. The electrons are free, so metals conduct.','<b>Ionic solids:</b> ions are charged but stuck in the lattice, so no conduction. <b>Melted or dissolved</b>, they are free, so they conduct.','<b>Covalent compounds:</b> neutral molecules, no charged particles, so no conduction.'])}${kp('Always say <b>which</b> charged particle moves: <b>electrons</b> in metals and wires, <b>ions</b> in melts and solutions.')}`,
+
+`<span class="tag">Scene 3</span><h2>The set-up and what we see</h2><div class="card">${cell(`<g class="bb">${io(430,160,'n','').replace('r="11"','r="7"')}</g><g class="bb" style="animation-delay:-1.2s"><circle cx="400" cy="170" r="7" fill="#b45309" opacity=".7"/></g>${T(470,150,'brown gas','#92400e',11,'start')}<g class="pbm"><circle cx="170" cy="240" r="7" fill="#64748b"/></g>${T(120,200,'lead','#475569',11)}`)}</div>
+${li(['<b>Bulb lights:</b> electrons are flowing in the wire, so the circuit is complete.','<b>Anode (+):</b> bubbles of <b>brown bromine gas</b> appear.','<b>Cathode (−):</b> nothing visible at first. Later, <b>shiny molten lead</b> is found underneath.','<b>Switch off the heat:</b> the lead bromide goes solid, the bubbling stops and the bulb goes out.'])}${kp('The 6 V supply can be a battery or a power pack. The exact voltage is not important.')}`,
+
+`<span class="tag">Scene 4</span><h2>Melting sets the ions free</h2><div class="card"><svg viewBox="0 0 600 330"><rect width="600" height="330" rx="14" fill="#fff7ed"/>${T(300,40,'Solid PbBr₂ → (heat) → Molten PbBr₂','#9a3412',17)}${T(300,80,'Watch the ions leave their fixed places…','#475569',13)}${mg.replace(/animation-delay:-/g,'animation-delay:-')}${T(300,300,'There are 2 Br⁻ for every 1 Pb²⁺, so the compound is neutral overall.','#0f766e',13)}</svg></div>
+${li(['In the <b>solid</b>, Pb²⁺ and Br⁻ ions are packed in a giant lattice. Strong attractions hold them still.','<b>Heating</b> gives the ions energy. They break free and move around in the <b>liquid</b>.','Now there are <b>charged particles that can move</b>, so the melt can conduct.'])}${kp('Before melting, the solid lead bromide does <b>not</b> conduct. Melting is what switches conduction on.')}`,
+
+`<span class="tag">Scene 5</span><h2>At the cathode (−): the lead ion receives electrons</h2><div class="card"><svg viewBox="0 0 600 330"><rect width="600" height="330" rx="14" fill="#fef3c7"/><rect x="100" y="60" width="480" height="240" fill="#fcd34d" opacity=".55"/><rect x="40" y="60" width="60" height="240" rx="6" fill="#334155"/>${T(70,322,'Cathode (−)','#1d4ed8',13)}
+<path d="M330 28H70V58" fill="none" stroke="#b45309" stroke-width="5"/><polygon points="70,62 62,48 78,48" fill="#2563eb"/><polygon points="200,28 214,21 214,35" fill="#2563eb"/><rect x="330" y="10" width="120" height="36" rx="6" fill="#16a34a"/>${T(390,33,'− terminal','#fff',13)}${T(200,16,'electrons flow in from the battery','#1d4ed8',12)}
+${[0,1,2,3].map(i=>`<circle r="6" fill="#2563eb"><animateMotion dur="3.2s" begin="-${i*.8}s" repeatCount="indefinite" path="M330 28H70V110"/></circle>`).join('')}${[100,130,160,240].map(y=>em(86,y)).join('')}${T(300,95,'extra e⁻ on the cathode make it negative','#1d4ed8',12)}
+<polygon points="320,150 340,140 340,160" fill="#7c3aed"/>${T(440,155,'Pb²⁺ moves toward the −','#7c3aed',12)}
+<g transform="translate(420 200)"><g class="zi"><circle class="kc" r="22" fill="#64748b"/><text class="k1" text-anchor="middle" y="5" font-size="14" font-weight="700" fill="#fff">2+</text><text class="k2" text-anchor="middle" y="5" font-size="14" font-weight="700" fill="#fff">+</text><text class="k3" text-anchor="middle" y="5" font-size="13" font-weight="700" fill="#1e293b">Pb</text></g></g>${em(105,192,'j1')}${em(105,212,'j2')}
+<text class="c1" x="340" y="285" text-anchor="middle" font-size="14" font-weight="700" fill="#0f766e">① Pb²⁺ is attracted to the negative cathode</text><text class="c2" x="340" y="285" text-anchor="middle" font-size="14" font-weight="700" fill="#7c3aed">② it receives 2 electrons: 2+ → + → 0</text><text class="c3" x="340" y="285" text-anchor="middle" font-size="14" font-weight="700" fill="#b45309">③ a neutral Pb atom sinks as molten lead</text></svg></div>
+${li(['The power supply pushes <b>electrons</b> along the wire (see the blue arrows) onto the cathode, so it is <b>negative</b>.','<b>Positive</b> Pb²⁺ is attracted to the negative electrode.','At the surface, <b>two electrons jump from the cathode onto the ion</b>. Each electron cancels one + charge: 2+ → + → neutral.','The neutral lead atom sinks as molten lead.'])}<div class="eq">Pb²⁺ + 2e⁻ → Pb</div>${kp('Gaining electrons is <b>reduction</b>. Electrons are shown as e⁻ on the left side of the half-equation.')}`,
+
+`<span class="tag">Scene 6</span><h2>At the anode (+): bromide gives electrons away</h2><div class="card"><svg viewBox="0 0 600 330"><rect width="600" height="330" rx="14" fill="#ffedd5"/><rect x="20" y="60" width="480" height="240" fill="#fcd34d" opacity=".55"/><rect x="500" y="60" width="60" height="240" rx="6" fill="#334155"/>${T(530,322,'Anode (+)','#c2410c',13)}
+<path d="M530 58V28H240" fill="none" stroke="#b45309" stroke-width="5"/><polygon points="530,40 523,54 537,54" fill="#2563eb"/><polygon points="400,28 414,21 414,35" fill="#2563eb"/><rect x="130" y="10" width="110" height="36" rx="6" fill="#16a34a"/>${T(185,33,'+ terminal','#fff',13)}${T(400,18,'electrons flow back to the battery','#1d4ed8',12)}
+${[['M478 170H530V28H240','ev1','0;.46;.92;1'],['M478 240H530V28H240','ev2','0;.52;.97;1']].map(([p,c,k])=>`<circle r="6" fill="#2563eb" class="${c}"><animateMotion dur="6s" repeatCount="indefinite" path="${p}" keyPoints="0;0;1;1" keyTimes="${k}" calcMode="linear"/></circle>`).join('')}
+<polygon points="260,110 240,100 240,120" fill="#c2410c" transform="rotate(180 250 110)"/>${T(150,115,'Br⁻ moves toward the +','#c2410c',12)}${T(300,95,'(e⁻ shown as blue dots)','#1d4ed8',11)}
+${[[170,28],[240,-28]].map(([y,m])=>`<g transform="translate(150 ${y})"><g class="zb" style="--m:${m}px"><circle class="ac" r="18" fill="#f97316"/><text class="a1" text-anchor="middle" y="5" font-size="16" font-weight="700" fill="#fff">−</text><text class="a2" text-anchor="middle" y="5" font-size="12" font-weight="700" fill="#fff">Br</text></g></g>`).join('')}
+<text class="c1" x="260" y="285" text-anchor="middle" font-size="14" font-weight="700" fill="#0f766e">① Br⁻ is attracted to the positive anode</text><text class="c2" x="260" y="285" text-anchor="middle" font-size="14" font-weight="700" fill="#7c3aed">② each Br⁻ gives its extra electron to the anode</text><text class="c3" x="260" y="285" text-anchor="middle" font-size="14" font-weight="700" fill="#b45309">③ atoms pair up as Br₂ gas; e⁻ flow to the + terminal</text></svg></div>
+${li(['The anode is <b>positive</b>, so negative <b>Br⁻ ions</b> are attracted to it.','At the surface, each Br⁻ <b>gives its extra electron to the anode</b>. The electron then flows through the wire <b>to the positive terminal</b>.','Without the extra electron the ion is a neutral Br atom. Two Br atoms <b>pair up</b> to make Br₂, a brown gas.'])}<div class="eq">2Br⁻ → Br₂ + 2e⁻</div>${kp('Losing electrons is <b>oxidation</b>. <b>OIL RIG</b>: Oxidation Is Loss, Reduction Is Gain.')}`,
+
+`<span class="tag">Scene 7</span><h2>The whole circuit together</h2><div class="card">${cell(`<g>${[0,1,2,3].map(i=>`<circle r="6" fill="#2563eb"><animateMotion dur="3.6s" begin="-${i*.9}s" repeatCount="indefinite" path="M270 30H170V150"/></circle>`).join('')}${[0,1,2,3].map(i=>`<circle r="6" fill="#2563eb"><animateMotion dur="3.6s" begin="-${i*.9}s" repeatCount="indefinite" path="M430 150V30H330"/></circle>`).join('')}</g>
+${[0,1,2].map(i=>`<g class="mi" style="--a:${-10}px;--b:-70px;animation-delay:-${i*1.1}s">${io(300+i*30,190+i*22,'p','')}</g>`).join('')}${[0,1,2].map(i=>`<g class="mi" style="--a:0px;--b:70px;animation-delay:-${i*1.1}s">${io(170+i*40,200+i*20,'n','').replace('<g class=""','<g')}</g>`).join('')}${T(300,70,'electrons ● move in the WIRE','#1d4ed8',13)}${T(300,150,'ions move in the MELT','#7c3aed',13)}`)}</div>
+${li(['<b>In the wire:</b> electrons flow from the negative terminal to the cathode, and from the anode back to the positive terminal.','<b>In the melt:</b> ions carry the charge. Pb²⁺ go to the cathode and Br⁻ go to the anode.','Electrons gained at the cathode are balanced by electrons lost at the anode, so the bulb stays lit.','Ions that give up or receive electrons are said to be <b>discharged</b>.'])}${kp('<b>Electrons flow in the external circuit. Ions flow in the electrolyte.</b> Never mix the two up.')}<div class="eq">PbBr₂(l) → Pb(l) + Br₂(g)</div>`
+];
+const N=["Welcome! Today we will watch electricity split a compound into its elements. The compound is lead bromide. It contains positive lead ions and negative bromide ions. When we pass electricity through it, we get lead metal and bromine gas. This is called electrolysis. Let us go step by step.",
+"To carry electricity, a substance needs charged particles that are free to move. In a metal, the charged particles are electrons, and they are free to flow. In a solid ionic compound, the ions are charged, but they are locked in the lattice, so they cannot move. When the compound is melted or dissolved, the ions are free, so it conducts. Covalent compounds have only neutral molecules, so they do not conduct.",
+"Here is the apparatus. Lead bromide is heated until it melts. Two carbon electrodes dip into the liquid, and they are connected to a six volt supply and a bulb. The bulb lights up, so electrons are flowing around the circuit. Brown bromine gas bubbles off at the positive electrode, the anode. Molten lead collects at the negative electrode, the cathode. If we stop heating, the liquid goes solid, the ions are locked again, and the bulb goes out.",
+"In the solid, lead ions and bromide ions are held tightly in a lattice. When we heat it, the ions gain energy and break free from their places. Now they move around in the liquid. There are two bromide ions for every lead ion, so the compound is neutral overall. Free moving ions are what let the liquid carry electricity.",
+"Now watch the cathode. The power supply pushes extra electrons along the wire and onto the cathode, so it becomes negative. The blue arrows show the electrons flowing from the negative terminal to the cathode. The positive lead ion is attracted to the negative electrode. When it reaches the electrode, two electrons jump onto it. Each electron cancels one positive charge. So the ion goes from two plus, to one plus, to neutral. It is now a lead atom, and it sinks as molten lead. The half equation is: lead two plus, plus two electrons, gives lead. Gaining electrons is called reduction.",
+"Now the anode, which is positive. The negative bromide ions are attracted to it. At the electrode, each bromide ion gives away its extra electron to the anode. The electron then flows along the wire towards the positive terminal of the power supply, as the arrows show. Without its extra electron, the ion becomes a neutral bromine atom. Two bromine atoms join to make a bromine molecule, which is a brown gas. The half equation is: two bromide ions give bromine, plus two electrons. Losing electrons is called oxidation. Remember Oil Rig. Oxidation is loss, reduction is gain.",
+"Let us put it all together. Electrons travel in the wire. They go from the negative terminal to the cathode, and from the anode back to the positive terminal. Inside the melt, ions carry the charge. Lead ions move to the cathode, and bromide ions move to the anode. The electrons gained at the cathode equal the electrons lost at the anode, so the circuit is complete and the bulb stays lit. Remember, electrons flow in the wire, ions flow in the liquid."];
+const nar=i=>`<div class="nar"><button class="lb" onclick="play(${i})">🔊 Listen to the explanation</button><label><input type="checkbox"> slower</label><p class="tr">${N[i].match(/[^.]+\./g).map(x=>`<span>${x.trim()} </span>`).join('')}</p></div>`;
+const m=document.getElementById('m'),d=document.getElementById('dots');let n=0,cur=-1;
+m.innerHTML=S.map((s,i)=>`<section class="sc">${nar(i)}${s}</section>`).join('');
+d.innerHTML=S.map(()=>'<i></i>').join('');
+const sc=[...m.children],ds=[...d.children],ss=window.speechSynthesis;
+function stop(){cur=-1;if(ss)ss.cancel();document.querySelectorAll('.hl').forEach(x=>x.classList.remove('hl'));document.querySelectorAll('.lb').forEach(b=>b.textContent='🔊 Listen to the explanation')}
+function play(i){if(!ss){alert('Sorry, this browser cannot read aloud. Please read the highlighted text.');return}if(cur==i){stop();return}stop();cur=i;const sp=[...sc[i].querySelectorAll('.tr span')],sl=sc[i].querySelector('input').checked;sc[i].querySelector('.lb').textContent='⏹ Stop';let k=0;
+(function nx(){if(cur!=i||k>=sp.length){if(cur==i)stop();return}sp.forEach(x=>x.classList.remove('hl'));sp[k].classList.add('hl');const u=new SpeechSynthesisUtterance(sp[k].textContent);u.lang='en-GB';u.rate=sl?.7:.9;u.onend=()=>{k++;nx()};u.onerror=()=>stop();ss.speak(u)})()}
+function go(i){stop();n=Math.max(0,Math.min(S.length-1,i));sc.forEach((e,k)=>e.classList.toggle('on',k==n));ds.forEach((e,k)=>e.classList.toggle('on',k==n));pv.disabled=n==0;nx.disabled=n==S.length-1;scrollTo(0,0)}
+pv.onclick=()=>go(n-1);nx.onclick=()=>go(n+1);
+addEventListener('keydown',e=>{if(e.key=='ArrowRight')go(n+1);if(e.key=='ArrowLeft')go(n-1)});
+go(0);
+</script></body></html>
